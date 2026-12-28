@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fake Fetch With Promises</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#f4f6fb] flex items-start justify-center pt-35 px-4">
+    <div class="bg-[#ffffff] max-w-[540px] rounded-xl shadow-xl p-8">
+        <h1 class="text-[20px] font-bold text-[#111827] tracking-tight">
+            Fake Fetch With Promises
+        </h1>
+        <p class="text-[14px] text-[#4b5563] mt-2 leading-relaxed">
+            Write a function that pretends to fetch a user from a server using a Promise and setTimeout, then show the
+            result with async/await.
+        </p>
+        <input type="text" placeholder="User id (1-10)"
+            class="w-full mt-6 px-4 py-3 text-[14.5px] text-gray-700 placeholder-[#6b7280] border border-[#e5e7eb] rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" />
+        <button type="button"
+            class="mt-4 bg-[#1c6ee8] hover:bg-[#175cc4] text-white text-[14px] font-medium px-5 py-2.5 rounded-lg transition cursor-pointer">
+            Load user
+        </button>
+        <div id="output" class="mt-4 text-[14px] hidden"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
